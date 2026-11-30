@@ -1,0 +1,3572 @@
+[
+ {
+  "seq": 0,
+  "side": "buy",
+  "notional_quote_units": "126250000",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1,
+  "side": "buy",
+  "notional_quote_units": "128075796",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 2,
+  "side": "buy",
+  "notional_quote_units": "132549990",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 3,
+  "side": "buy",
+  "notional_quote_units": "126772116",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 4,
+  "side": "buy",
+  "notional_quote_units": "123249639",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 5,
+  "side": "buy",
+  "notional_quote_units": "124722851",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 6,
+  "side": "buy",
+  "notional_quote_units": "87959948",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 7,
+  "side": "buy",
+  "notional_quote_units": "49966531",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 8,
+  "side": "buy",
+  "notional_quote_units": "44980900",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 9,
+  "side": "buy",
+  "notional_quote_units": "53723157",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 10,
+  "side": "buy",
+  "notional_quote_units": "1749072",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 13,
+  "side": "sell",
+  "qty": "85654",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 14,
+  "side": "sell",
+  "qty": "131702",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 15,
+  "side": "sell",
+  "qty": "97109",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 16,
+  "side": "sell",
+  "qty": "51946",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 17,
+  "side": "sell",
+  "qty": "15190",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 18,
+  "side": "sell",
+  "qty": "2030",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 19,
+  "side": "buy",
+  "notional_quote_units": "30175600",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 20,
+  "side": "buy",
+  "notional_quote_units": "28012059",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 21,
+  "side": "buy",
+  "notional_quote_units": "30998941",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 22,
+  "side": "buy",
+  "notional_quote_units": "34747517",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 23,
+  "side": "buy",
+  "notional_quote_units": "46244236",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 24,
+  "side": "buy",
+  "notional_quote_units": "51991261",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 25,
+  "side": "buy",
+  "notional_quote_units": "5248626",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 44,
+  "side": "sell",
+  "qty": "22786",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 45,
+  "side": "sell",
+  "qty": "22799",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 46,
+  "side": "sell",
+  "qty": "21533",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 47,
+  "side": "sell",
+  "qty": "11404",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 48,
+  "side": "sell",
+  "qty": "1693",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 49,
+  "side": "sell",
+  "qty": "1689",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 50,
+  "side": "sell",
+  "qty": "2094",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 51,
+  "side": "buy",
+  "notional_quote_units": "1011241",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 52,
+  "side": "buy",
+  "notional_quote_units": "1265352",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 53,
+  "side": "buy",
+  "notional_quote_units": "1002290",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 54,
+  "side": "buy",
+  "notional_quote_units": "46571763",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 73,
+  "side": "sell",
+  "qty": "43462",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 74,
+  "side": "sell",
+  "qty": "106784",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 75,
+  "side": "sell",
+  "qty": "2083",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 76,
+  "side": "sell",
+  "qty": "1689",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 77,
+  "side": "sell",
+  "qty": "1729",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 78,
+  "side": "sell",
+  "qty": "78529",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 79,
+  "side": "sell",
+  "qty": "78100",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 80,
+  "side": "sell",
+  "qty": "70922",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 81,
+  "side": "sell",
+  "qty": "16487",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 82,
+  "side": "sell",
+  "qty": "2071",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 83,
+  "side": "sell",
+  "qty": "2098",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 84,
+  "side": "buy",
+  "notional_quote_units": "1100312",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 85,
+  "side": "sell",
+  "qty": "95937",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 86,
+  "side": "sell",
+  "qty": "95459",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 87,
+  "side": "sell",
+  "qty": "96646",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 88,
+  "side": "sell",
+  "qty": "95795",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 89,
+  "side": "sell",
+  "qty": "95366",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 90,
+  "side": "sell",
+  "qty": "95358",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 91,
+  "side": "sell",
+  "qty": "96195",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 92,
+  "side": "sell",
+  "qty": "95343",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 93,
+  "side": "sell",
+  "qty": "95336",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 94,
+  "side": "sell",
+  "qty": "94907",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 95,
+  "side": "sell",
+  "qty": "73805",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 96,
+  "side": "sell",
+  "qty": "51453",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 97,
+  "side": "sell",
+  "qty": "2067",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 98,
+  "side": "sell",
+  "qty": "2097",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 99,
+  "side": "sell",
+  "qty": "1687",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 100,
+  "side": "sell",
+  "qty": "1688",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 101,
+  "side": "sell",
+  "qty": "2069",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 102,
+  "side": "sell",
+  "qty": "1687",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 105,
+  "side": "sell",
+  "qty": "1692",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 106,
+  "side": "sell",
+  "qty": "1690",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 107,
+  "side": "sell",
+  "qty": "1718",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 108,
+  "side": "sell",
+  "qty": "1726",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 109,
+  "side": "sell",
+  "qty": "75934",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 110,
+  "side": "sell",
+  "qty": "110061",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 212,
+  "side": "buy",
+  "notional_quote_units": "72877441",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 213,
+  "side": "buy",
+  "notional_quote_units": "76929181",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 214,
+  "side": "buy",
+  "notional_quote_units": "120260895",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 215,
+  "side": "buy",
+  "notional_quote_units": "115997270",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 216,
+  "side": "buy",
+  "notional_quote_units": "117975246",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 217,
+  "side": "buy",
+  "notional_quote_units": "133986063",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 218,
+  "side": "buy",
+  "notional_quote_units": "77601524",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 219,
+  "side": "buy",
+  "notional_quote_units": "74106501",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 220,
+  "side": "buy",
+  "notional_quote_units": "32529794",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 221,
+  "side": "buy",
+  "notional_quote_units": "30042987",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 222,
+  "side": "buy",
+  "notional_quote_units": "1239716",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 223,
+  "side": "buy",
+  "notional_quote_units": "1488872",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 224,
+  "side": "buy",
+  "notional_quote_units": "1218895",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 225,
+  "side": "buy",
+  "notional_quote_units": "1249063",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 226,
+  "side": "sell",
+  "qty": "1713",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 227,
+  "side": "sell",
+  "qty": "1694",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 228,
+  "side": "buy",
+  "notional_quote_units": "1001650",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 229,
+  "side": "buy",
+  "notional_quote_units": "73928963",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 230,
+  "side": "buy",
+  "notional_quote_units": "71332138",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 258,
+  "side": "sell",
+  "qty": "331471",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 259,
+  "side": "sell",
+  "qty": "253773",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 260,
+  "side": "sell",
+  "qty": "184590",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 261,
+  "side": "sell",
+  "qty": "185017",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 262,
+  "side": "sell",
+  "qty": "184562",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 263,
+  "side": "sell",
+  "qty": "184954",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 264,
+  "side": "sell",
+  "qty": "112124",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 265,
+  "side": "sell",
+  "qty": "2072",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 266,
+  "side": "sell",
+  "qty": "2087",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 267,
+  "side": "sell",
+  "qty": "1691",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 268,
+  "side": "sell",
+  "qty": "1693",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 269,
+  "side": "sell",
+  "qty": "1705",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 270,
+  "side": "sell",
+  "qty": "132513",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 271,
+  "side": "sell",
+  "qty": "2052",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 272,
+  "side": "buy",
+  "notional_quote_units": "1022282",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 273,
+  "side": "sell",
+  "qty": "1709",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 274,
+  "side": "sell",
+  "qty": "1712",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 275,
+  "side": "sell",
+  "qty": "1714",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 276,
+  "side": "sell",
+  "qty": "68154",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 277,
+  "side": "sell",
+  "qty": "20732",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 278,
+  "side": "sell",
+  "qty": "20734",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 286,
+  "side": "buy",
+  "notional_quote_units": "29611438",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 287,
+  "side": "buy",
+  "notional_quote_units": "110188089",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 288,
+  "side": "buy",
+  "notional_quote_units": "141847414",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 289,
+  "side": "buy",
+  "notional_quote_units": "145099004",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 290,
+  "side": "buy",
+  "notional_quote_units": "145313557",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 291,
+  "side": "buy",
+  "notional_quote_units": "137250262",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 292,
+  "side": "buy",
+  "notional_quote_units": "138221768",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 293,
+  "side": "buy",
+  "notional_quote_units": "136184636",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 294,
+  "side": "buy",
+  "notional_quote_units": "20061423",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 314,
+  "side": "sell",
+  "qty": "134243",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 315,
+  "side": "sell",
+  "qty": "135172",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 316,
+  "side": "sell",
+  "qty": "134733",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 317,
+  "side": "sell",
+  "qty": "134717",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 318,
+  "side": "sell",
+  "qty": "132160",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 319,
+  "side": "sell",
+  "qty": "95289",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 320,
+  "side": "sell",
+  "qty": "94867",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 321,
+  "side": "sell",
+  "qty": "2055",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 322,
+  "side": "sell",
+  "qty": "1695",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 323,
+  "side": "sell",
+  "qty": "1694",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 324,
+  "side": "sell",
+  "qty": "1693",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 325,
+  "side": "sell",
+  "qty": "57199",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 326,
+  "side": "sell",
+  "qty": "196121",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 327,
+  "side": "sell",
+  "qty": "196014",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 328,
+  "side": "sell",
+  "qty": "194286",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 329,
+  "side": "sell",
+  "qty": "90992",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 330,
+  "side": "sell",
+  "qty": "59246",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 331,
+  "side": "sell",
+  "qty": "31741",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 347,
+  "side": "buy",
+  "notional_quote_units": "40947654",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 348,
+  "side": "buy",
+  "notional_quote_units": "1031064",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 349,
+  "side": "buy",
+  "notional_quote_units": "1500048",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 350,
+  "side": "buy",
+  "notional_quote_units": "1256942",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 351,
+  "side": "buy",
+  "notional_quote_units": "1005571",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 352,
+  "side": "buy",
+  "notional_quote_units": "2010520",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 353,
+  "side": "buy",
+  "notional_quote_units": "1260393",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 354,
+  "side": "buy",
+  "notional_quote_units": "75372042",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 355,
+  "side": "buy",
+  "notional_quote_units": "73394889",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 356,
+  "side": "buy",
+  "notional_quote_units": "76148684",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 357,
+  "side": "buy",
+  "notional_quote_units": "71118966",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 358,
+  "side": "buy",
+  "notional_quote_units": "75631947",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 359,
+  "side": "buy",
+  "notional_quote_units": "135176411",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 360,
+  "side": "buy",
+  "notional_quote_units": "85916347",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 361,
+  "side": "buy",
+  "notional_quote_units": "74565043",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 362,
+  "side": "buy",
+  "notional_quote_units": "1185998",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 363,
+  "side": "buy",
+  "notional_quote_units": "1237054",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 364,
+  "side": "buy",
+  "notional_quote_units": "1248344",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 365,
+  "side": "buy",
+  "notional_quote_units": "1256135",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 366,
+  "side": "buy",
+  "notional_quote_units": "1256070",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 367,
+  "side": "buy",
+  "notional_quote_units": "2047390",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 368,
+  "side": "buy",
+  "notional_quote_units": "1507249",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 369,
+  "side": "buy",
+  "notional_quote_units": "2009455",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 370,
+  "side": "buy",
+  "notional_quote_units": "1507238",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 371,
+  "side": "buy",
+  "notional_quote_units": "2009445",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 372,
+  "side": "buy",
+  "notional_quote_units": "45000386",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 373,
+  "side": "buy",
+  "notional_quote_units": "42190266",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 374,
+  "side": "buy",
+  "notional_quote_units": "45451519",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 375,
+  "side": "buy",
+  "notional_quote_units": "43440585",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 376,
+  "side": "buy",
+  "notional_quote_units": "42684676",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 377,
+  "side": "buy",
+  "notional_quote_units": "53226770",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 378,
+  "side": "buy",
+  "notional_quote_units": "1255312",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 453,
+  "side": "sell",
+  "qty": "212317",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 454,
+  "side": "sell",
+  "qty": "66210",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 455,
+  "side": "sell",
+  "qty": "27560",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 456,
+  "side": "sell",
+  "qty": "5088",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 457,
+  "side": "sell",
+  "qty": "6359",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 458,
+  "side": "sell",
+  "qty": "1690",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 459,
+  "side": "sell",
+  "qty": "2082",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 460,
+  "side": "sell",
+  "qty": "2092",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 461,
+  "side": "sell",
+  "qty": "2074",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 462,
+  "side": "buy",
+  "notional_quote_units": "1053789",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 463,
+  "side": "buy",
+  "notional_quote_units": "1280041",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 464,
+  "side": "buy",
+  "notional_quote_units": "1026111",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 465,
+  "side": "buy",
+  "notional_quote_units": "55651485",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 466,
+  "side": "buy",
+  "notional_quote_units": "66431662",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 467,
+  "side": "buy",
+  "notional_quote_units": "67930556",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 483,
+  "side": "sell",
+  "qty": "116970",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 484,
+  "side": "sell",
+  "qty": "61515",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 485,
+  "side": "sell",
+  "qty": "109805",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 486,
+  "side": "sell",
+  "qty": "295901",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 487,
+  "side": "sell",
+  "qty": "8484",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 488,
+  "side": "sell",
+  "qty": "1923",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 489,
+  "side": "buy",
+  "notional_quote_units": "1053816",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 490,
+  "side": "sell",
+  "qty": "1695",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 491,
+  "side": "sell",
+  "qty": "1906",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 492,
+  "side": "sell",
+  "qty": "196262",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 493,
+  "side": "sell",
+  "qty": "194599",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 494,
+  "side": "sell",
+  "qty": "195771",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 495,
+  "side": "sell",
+  "qty": "195313",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 496,
+  "side": "sell",
+  "qty": "188077",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 497,
+  "side": "sell",
+  "qty": "64371",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 498,
+  "side": "sell",
+  "qty": "64385",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 546,
+  "side": "buy",
+  "notional_quote_units": "7061797",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 547,
+  "side": "buy",
+  "notional_quote_units": "4291786",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 548,
+  "side": "buy",
+  "notional_quote_units": "1515822",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 549,
+  "side": "buy",
+  "notional_quote_units": "3531775",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 550,
+  "side": "buy",
+  "notional_quote_units": "6055016",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 551,
+  "side": "buy",
+  "notional_quote_units": "7317531",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 552,
+  "side": "buy",
+  "notional_quote_units": "257267280",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 553,
+  "side": "buy",
+  "notional_quote_units": "220529904",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 554,
+  "side": "buy",
+  "notional_quote_units": "219168675",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 555,
+  "side": "buy",
+  "notional_quote_units": "126553683",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 556,
+  "side": "buy",
+  "notional_quote_units": "87223263",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 557,
+  "side": "buy",
+  "notional_quote_units": "13097740",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 558,
+  "side": "buy",
+  "notional_quote_units": "13108479",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 559,
+  "side": "buy",
+  "notional_quote_units": "14371580",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 560,
+  "side": "buy",
+  "notional_quote_units": "11345811",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 561,
+  "side": "buy",
+  "notional_quote_units": "15127429",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 562,
+  "side": "buy",
+  "notional_quote_units": "1260610",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 581,
+  "side": "sell",
+  "qty": "26302",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 582,
+  "side": "sell",
+  "qty": "565945",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 583,
+  "side": "sell",
+  "qty": "409549",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 584,
+  "side": "sell",
+  "qty": "409321",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 585,
+  "side": "sell",
+  "qty": "141595",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 586,
+  "side": "sell",
+  "qty": "72512",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 587,
+  "side": "sell",
+  "qty": "71670",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 634,
+  "side": "buy",
+  "notional_quote_units": "327886454",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 635,
+  "side": "buy",
+  "notional_quote_units": "80347753",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 636,
+  "side": "sell",
+  "qty": "1997",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 637,
+  "side": "buy",
+  "notional_quote_units": "499231467",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 638,
+  "side": "buy",
+  "notional_quote_units": "62731306",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 639,
+  "side": "buy",
+  "notional_quote_units": "40381436",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 640,
+  "side": "sell",
+  "qty": "69637",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 641,
+  "side": "sell",
+  "qty": "1755",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 642,
+  "side": "sell",
+  "qty": "363667",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 643,
+  "side": "sell",
+  "qty": "531503",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 644,
+  "side": "sell",
+  "qty": "419465",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 645,
+  "side": "sell",
+  "qty": "154621",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 646,
+  "side": "sell",
+  "qty": "178318",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 648,
+  "side": "buy",
+  "notional_quote_units": "49283732",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 649,
+  "side": "buy",
+  "notional_quote_units": "164811624",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 650,
+  "side": "buy",
+  "notional_quote_units": "68810069",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 651,
+  "side": "buy",
+  "notional_quote_units": "1512867",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 652,
+  "side": "buy",
+  "notional_quote_units": "1178554",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 653,
+  "side": "sell",
+  "qty": "1793",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 654,
+  "side": "buy",
+  "notional_quote_units": "1366242",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 655,
+  "side": "buy",
+  "notional_quote_units": "1220890",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 656,
+  "side": "sell",
+  "qty": "1895",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 657,
+  "side": "sell",
+  "qty": "1722",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 658,
+  "side": "sell",
+  "qty": "228224",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 659,
+  "side": "sell",
+  "qty": "257185",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 662,
+  "side": "buy",
+  "notional_quote_units": "39685067",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 663,
+  "side": "buy",
+  "notional_quote_units": "1015144",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 664,
+  "side": "buy",
+  "notional_quote_units": "1011676",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 665,
+  "side": "buy",
+  "notional_quote_units": "12908928",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 666,
+  "side": "buy",
+  "notional_quote_units": "1519831",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 667,
+  "side": "buy",
+  "notional_quote_units": "1261543",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 668,
+  "side": "buy",
+  "notional_quote_units": "1251938",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 669,
+  "side": "buy",
+  "notional_quote_units": "1018506",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 670,
+  "side": "buy",
+  "notional_quote_units": "1018969",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 671,
+  "side": "buy",
+  "notional_quote_units": "1518117",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 672,
+  "side": "buy",
+  "notional_quote_units": "30872125",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 673,
+  "side": "sell",
+  "qty": "1839",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 674,
+  "side": "buy",
+  "notional_quote_units": "1306240",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 675,
+  "side": "buy",
+  "notional_quote_units": "287147499",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 676,
+  "side": "buy",
+  "notional_quote_units": "85248902",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 677,
+  "side": "buy",
+  "notional_quote_units": "101891813",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 678,
+  "side": "buy",
+  "notional_quote_units": "76071217",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 679,
+  "side": "buy",
+  "notional_quote_units": "78856522",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 680,
+  "side": "buy",
+  "notional_quote_units": "203693636",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 681,
+  "side": "buy",
+  "notional_quote_units": "84866146",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 688,
+  "side": "sell",
+  "qty": "549409",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 689,
+  "side": "sell",
+  "qty": "434669",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 690,
+  "side": "sell",
+  "qty": "352173",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 691,
+  "side": "sell",
+  "qty": "145424",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 692,
+  "side": "sell",
+  "qty": "135160",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 693,
+  "side": "sell",
+  "qty": "2126",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 694,
+  "side": "buy",
+  "notional_quote_units": "1053149",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 695,
+  "side": "sell",
+  "qty": "1768",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 696,
+  "side": "sell",
+  "qty": "103348",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 717,
+  "side": "buy",
+  "notional_quote_units": "246453706",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 718,
+  "side": "buy",
+  "notional_quote_units": "48378539",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 719,
+  "side": "buy",
+  "notional_quote_units": "39545460",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 720,
+  "side": "buy",
+  "notional_quote_units": "1128388",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 721,
+  "side": "buy",
+  "notional_quote_units": "1514838",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 722,
+  "side": "sell",
+  "qty": "1824",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 723,
+  "side": "sell",
+  "qty": "1817",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 724,
+  "side": "buy",
+  "notional_quote_units": "1332965",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 725,
+  "side": "sell",
+  "qty": "1813",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 726,
+  "side": "sell",
+  "qty": "1744",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 727,
+  "side": "sell",
+  "qty": "1753",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 728,
+  "side": "sell",
+  "qty": "1729",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 729,
+  "side": "sell",
+  "qty": "3184",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 730,
+  "side": "sell",
+  "qty": "2161",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 731,
+  "side": "sell",
+  "qty": "90786",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 732,
+  "side": "sell",
+  "qty": "130542",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 733,
+  "side": "sell",
+  "qty": "1708",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 734,
+  "side": "sell",
+  "qty": "2074",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 735,
+  "side": "sell",
+  "qty": "6107",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 736,
+  "side": "buy",
+  "notional_quote_units": "87177958",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 737,
+  "side": "buy",
+  "notional_quote_units": "1011370",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 738,
+  "side": "sell",
+  "qty": "1803",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 739,
+  "side": "sell",
+  "qty": "1786",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 740,
+  "side": "sell",
+  "qty": "2111",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 741,
+  "side": "sell",
+  "qty": "1731",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 742,
+  "side": "sell",
+  "qty": "55533",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 743,
+  "side": "sell",
+  "qty": "28960",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 744,
+  "side": "sell",
+  "qty": "118855",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 745,
+  "side": "sell",
+  "qty": "118820",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 746,
+  "side": "sell",
+  "qty": "118376",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 747,
+  "side": "sell",
+  "qty": "33696",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 751,
+  "side": "buy",
+  "notional_quote_units": "399608721",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 752,
+  "side": "buy",
+  "notional_quote_units": "160532912",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 753,
+  "side": "buy",
+  "notional_quote_units": "1080147",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 754,
+  "side": "sell",
+  "qty": "1771",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 755,
+  "side": "buy",
+  "notional_quote_units": "1120221",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 756,
+  "side": "sell",
+  "qty": "42564",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 757,
+  "side": "sell",
+  "qty": "127918",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 758,
+  "side": "sell",
+  "qty": "222013",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 759,
+  "side": "buy",
+  "notional_quote_units": "68580947",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 760,
+  "side": "buy",
+  "notional_quote_units": "25704798",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 761,
+  "side": "buy",
+  "notional_quote_units": "1132165",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 762,
+  "side": "buy",
+  "notional_quote_units": "1369975",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 763,
+  "side": "sell",
+  "qty": "1947",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 764,
+  "side": "buy",
+  "notional_quote_units": "1595667",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 765,
+  "side": "sell",
+  "qty": "1842",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 766,
+  "side": "buy",
+  "notional_quote_units": "1302583",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 767,
+  "side": "buy",
+  "notional_quote_units": "1005363",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 768,
+  "side": "buy",
+  "notional_quote_units": "1012994",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 769,
+  "side": "buy",
+  "notional_quote_units": "1260596",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 770,
+  "side": "buy",
+  "notional_quote_units": "1013054",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 771,
+  "side": "sell",
+  "qty": "1956",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 772,
+  "side": "sell",
+  "qty": "2093",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 773,
+  "side": "buy",
+  "notional_quote_units": "1106920",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 774,
+  "side": "buy",
+  "notional_quote_units": "1061779",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 775,
+  "side": "buy",
+  "notional_quote_units": "120608344",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 776,
+  "side": "buy",
+  "notional_quote_units": "84287980",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 777,
+  "side": "buy",
+  "notional_quote_units": "1130531",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 778,
+  "side": "buy",
+  "notional_quote_units": "181619638",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 779,
+  "side": "buy",
+  "notional_quote_units": "142179876",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 780,
+  "side": "buy",
+  "notional_quote_units": "48820507",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 795,
+  "side": "sell",
+  "qty": "334343",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 796,
+  "side": "sell",
+  "qty": "147577",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 797,
+  "side": "buy",
+  "notional_quote_units": "1188910",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 798,
+  "side": "buy",
+  "notional_quote_units": "1018112",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 799,
+  "side": "buy",
+  "notional_quote_units": "3908413",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 800,
+  "side": "buy",
+  "notional_quote_units": "2280027",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 801,
+  "side": "buy",
+  "notional_quote_units": "1781192",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 802,
+  "side": "buy",
+  "notional_quote_units": "22148246",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 803,
+  "side": "buy",
+  "notional_quote_units": "53695586",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 804,
+  "side": "buy",
+  "notional_quote_units": "56982015",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 805,
+  "side": "buy",
+  "notional_quote_units": "61810632",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 806,
+  "side": "buy",
+  "notional_quote_units": "78082970",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 830,
+  "side": "sell",
+  "qty": "586348",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 831,
+  "side": "sell",
+  "qty": "256384",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 832,
+  "side": "sell",
+  "qty": "1781",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 833,
+  "side": "buy",
+  "notional_quote_units": "1055415",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 834,
+  "side": "buy",
+  "notional_quote_units": "2591315",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 835,
+  "side": "buy",
+  "notional_quote_units": "1536525",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 836,
+  "side": "buy",
+  "notional_quote_units": "41490495",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 837,
+  "side": "buy",
+  "notional_quote_units": "102672246",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 838,
+  "side": "buy",
+  "notional_quote_units": "105726140",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 839,
+  "side": "buy",
+  "notional_quote_units": "105945700",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 840,
+  "side": "buy",
+  "notional_quote_units": "84691752",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 841,
+  "side": "buy",
+  "notional_quote_units": "52961617",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 858,
+  "side": "sell",
+  "qty": "132745",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 859,
+  "side": "sell",
+  "qty": "118965",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 860,
+  "side": "sell",
+  "qty": "158327",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 861,
+  "side": "sell",
+  "qty": "450024",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 862,
+  "side": "sell",
+  "qty": "530498",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 863,
+  "side": "sell",
+  "qty": "344660",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 876,
+  "side": "buy",
+  "notional_quote_units": "113197090",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 877,
+  "side": "buy",
+  "notional_quote_units": "1036562",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 878,
+  "side": "sell",
+  "qty": "1835",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 879,
+  "side": "sell",
+  "qty": "1753",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 880,
+  "side": "sell",
+  "qty": "190604",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 883,
+  "side": "buy",
+  "notional_quote_units": "249453228",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 884,
+  "side": "buy",
+  "notional_quote_units": "208616324",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 885,
+  "side": "buy",
+  "notional_quote_units": "141877873",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 886,
+  "side": "buy",
+  "notional_quote_units": "15599710",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 887,
+  "side": "buy",
+  "notional_quote_units": "47361960",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 888,
+  "side": "buy",
+  "notional_quote_units": "111685585",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 889,
+  "side": "buy",
+  "notional_quote_units": "133387282",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 890,
+  "side": "buy",
+  "notional_quote_units": "116466615",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 892,
+  "side": "sell",
+  "qty": "288149",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 893,
+  "side": "sell",
+  "qty": "1789",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 894,
+  "side": "sell",
+  "qty": "2097",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 895,
+  "side": "sell",
+  "qty": "1767",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 896,
+  "side": "buy",
+  "notional_quote_units": "1055636",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 897,
+  "side": "buy",
+  "notional_quote_units": "1038270",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 898,
+  "side": "buy",
+  "notional_quote_units": "106407907",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 899,
+  "side": "buy",
+  "notional_quote_units": "64313319",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 913,
+  "side": "sell",
+  "qty": "268549",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 914,
+  "side": "sell",
+  "qty": "377275",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 915,
+  "side": "sell",
+  "qty": "152617",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 916,
+  "side": "sell",
+  "qty": "2107",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 917,
+  "side": "sell",
+  "qty": "1984",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 918,
+  "side": "sell",
+  "qty": "1722",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 919,
+  "side": "buy",
+  "notional_quote_units": "1330111",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 920,
+  "side": "buy",
+  "notional_quote_units": "1285838",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 921,
+  "side": "buy",
+  "notional_quote_units": "1023569",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 922,
+  "side": "buy",
+  "notional_quote_units": "1105646",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 923,
+  "side": "buy",
+  "notional_quote_units": "98689372",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 924,
+  "side": "buy",
+  "notional_quote_units": "123478123",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 925,
+  "side": "buy",
+  "notional_quote_units": "78294533",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 926,
+  "side": "buy",
+  "notional_quote_units": "80070349",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 927,
+  "side": "buy",
+  "notional_quote_units": "87254498",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 928,
+  "side": "buy",
+  "notional_quote_units": "1283100",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 937,
+  "side": "sell",
+  "qty": "459580",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 938,
+  "side": "sell",
+  "qty": "1857",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 939,
+  "side": "buy",
+  "notional_quote_units": "1771484",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 940,
+  "side": "buy",
+  "notional_quote_units": "273876997",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 942,
+  "side": "sell",
+  "qty": "1117309",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 943,
+  "side": "sell",
+  "qty": "627122",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 958,
+  "side": "buy",
+  "notional_quote_units": "234694835",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 959,
+  "side": "buy",
+  "notional_quote_units": "199345117",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 960,
+  "side": "buy",
+  "notional_quote_units": "112663430",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 961,
+  "side": "buy",
+  "notional_quote_units": "409875344",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 962,
+  "side": "buy",
+  "notional_quote_units": "86509432",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 979,
+  "side": "sell",
+  "qty": "721653",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 980,
+  "side": "sell",
+  "qty": "1756",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 981,
+  "side": "sell",
+  "qty": "2054",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 982,
+  "side": "sell",
+  "qty": "266409",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 983,
+  "side": "sell",
+  "qty": "119229",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 984,
+  "side": "sell",
+  "qty": "2023",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 985,
+  "side": "buy",
+  "notional_quote_units": "1177143",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 986,
+  "side": "buy",
+  "notional_quote_units": "133992166",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 987,
+  "side": "buy",
+  "notional_quote_units": "1490073",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 988,
+  "side": "buy",
+  "notional_quote_units": "3137226",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 989,
+  "side": "buy",
+  "notional_quote_units": "147266614",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 990,
+  "side": "buy",
+  "notional_quote_units": "1260667",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 991,
+  "side": "buy",
+  "notional_quote_units": "1489424",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 992,
+  "side": "buy",
+  "notional_quote_units": "102576703",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 993,
+  "side": "buy",
+  "notional_quote_units": "271508691",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1004,
+  "side": "sell",
+  "qty": "371064",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1005,
+  "side": "sell",
+  "qty": "2025",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1006,
+  "side": "buy",
+  "notional_quote_units": "1033264",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1007,
+  "side": "buy",
+  "notional_quote_units": "1058566",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1008,
+  "side": "buy",
+  "notional_quote_units": "221128728",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1013,
+  "side": "sell",
+  "qty": "1135672",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1014,
+  "side": "sell",
+  "qty": "618939",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1033,
+  "side": "buy",
+  "notional_quote_units": "88175933",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1034,
+  "side": "buy",
+  "notional_quote_units": "92175491",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1035,
+  "side": "buy",
+  "notional_quote_units": "94274318",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1036,
+  "side": "buy",
+  "notional_quote_units": "30019612",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1037,
+  "side": "buy",
+  "notional_quote_units": "143482944",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1038,
+  "side": "buy",
+  "notional_quote_units": "106633034",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1039,
+  "side": "buy",
+  "notional_quote_units": "1250905",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1040,
+  "side": "buy",
+  "notional_quote_units": "1021684",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1041,
+  "side": "buy",
+  "notional_quote_units": "1256714",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1042,
+  "side": "sell",
+  "qty": "1865",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1043,
+  "side": "buy",
+  "notional_quote_units": "1940871",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1044,
+  "side": "buy",
+  "notional_quote_units": "1348655",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1045,
+  "side": "buy",
+  "notional_quote_units": "78152893",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1046,
+  "side": "buy",
+  "notional_quote_units": "127468293",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1047,
+  "side": "buy",
+  "notional_quote_units": "155500607",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1048,
+  "side": "buy",
+  "notional_quote_units": "70756728",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1049,
+  "side": "buy",
+  "notional_quote_units": "60504325",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1083,
+  "side": "sell",
+  "qty": "308197",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1084,
+  "side": "sell",
+  "qty": "143915",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1085,
+  "side": "sell",
+  "qty": "84434",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1086,
+  "side": "sell",
+  "qty": "260341",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1087,
+  "side": "sell",
+  "qty": "264248",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1088,
+  "side": "sell",
+  "qty": "263747",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1089,
+  "side": "sell",
+  "qty": "221064",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1090,
+  "side": "sell",
+  "qty": "123902",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1091,
+  "side": "sell",
+  "qty": "1723",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1092,
+  "side": "buy",
+  "notional_quote_units": "1078005",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1093,
+  "side": "sell",
+  "qty": "1777",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1094,
+  "side": "sell",
+  "qty": "1786",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1095,
+  "side": "sell",
+  "qty": "1772",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1096,
+  "side": "sell",
+  "qty": "42195",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1097,
+  "side": "sell",
+  "qty": "41307",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1102,
+  "side": "buy",
+  "notional_quote_units": "34260131",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1103,
+  "side": "buy",
+  "notional_quote_units": "29800673",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1104,
+  "side": "buy",
+  "notional_quote_units": "20044062",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1105,
+  "side": "buy",
+  "notional_quote_units": "171844100",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1106,
+  "side": "buy",
+  "notional_quote_units": "296573800",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1107,
+  "side": "buy",
+  "notional_quote_units": "254303522",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1108,
+  "side": "buy",
+  "notional_quote_units": "87171551",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1109,
+  "side": "buy",
+  "notional_quote_units": "65061820",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1110,
+  "side": "buy",
+  "notional_quote_units": "93781213",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1111,
+  "side": "buy",
+  "notional_quote_units": "1317027",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1152,
+  "side": "sell",
+  "qty": "234442",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1153,
+  "side": "sell",
+  "qty": "125935",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1154,
+  "side": "sell",
+  "qty": "1705",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1155,
+  "side": "sell",
+  "qty": "1760",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1156,
+  "side": "sell",
+  "qty": "1741",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1157,
+  "side": "buy",
+  "notional_quote_units": "1117714",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1158,
+  "side": "buy",
+  "notional_quote_units": "19380973",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1159,
+  "side": "buy",
+  "notional_quote_units": "20590774",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1160,
+  "side": "buy",
+  "notional_quote_units": "25077603",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1161,
+  "side": "buy",
+  "notional_quote_units": "19270497",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1162,
+  "side": "buy",
+  "notional_quote_units": "1027507",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1163,
+  "side": "sell",
+  "qty": "149771",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1164,
+  "side": "sell",
+  "qty": "895947",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1165,
+  "side": "sell",
+  "qty": "467949",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1166,
+  "side": "sell",
+  "qty": "24177",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1175,
+  "side": "buy",
+  "notional_quote_units": "35931157",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1176,
+  "side": "buy",
+  "notional_quote_units": "33575037",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1177,
+  "side": "buy",
+  "notional_quote_units": "224075631",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1178,
+  "side": "buy",
+  "notional_quote_units": "223068787",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1179,
+  "side": "buy",
+  "notional_quote_units": "221929068",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1180,
+  "side": "buy",
+  "notional_quote_units": "223166963",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1181,
+  "side": "buy",
+  "notional_quote_units": "95052113",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1228,
+  "side": "sell",
+  "qty": "1765895",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1233,
+  "side": "buy",
+  "notional_quote_units": "14685878",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1234,
+  "side": "buy",
+  "notional_quote_units": "1073379",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1235,
+  "side": "buy",
+  "notional_quote_units": "60349471",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1236,
+  "side": "buy",
+  "notional_quote_units": "189893550",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1237,
+  "side": "buy",
+  "notional_quote_units": "189923166",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1238,
+  "side": "buy",
+  "notional_quote_units": "253683334",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1239,
+  "side": "buy",
+  "notional_quote_units": "358455098",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1240,
+  "side": "sell",
+  "qty": "1769005",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1243,
+  "side": "buy",
+  "notional_quote_units": "77635987",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1244,
+  "side": "buy",
+  "notional_quote_units": "1061947",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1245,
+  "side": "buy",
+  "notional_quote_units": "65891552",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1246,
+  "side": "buy",
+  "notional_quote_units": "1073772",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1247,
+  "side": "buy",
+  "notional_quote_units": "17200098",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1248,
+  "side": "buy",
+  "notional_quote_units": "330463916",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1249,
+  "side": "buy",
+  "notional_quote_units": "436228339",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1250,
+  "side": "buy",
+  "notional_quote_units": "144185390",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1251,
+  "side": "sell",
+  "qty": "529188",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1252,
+  "side": "sell",
+  "qty": "330648",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1253,
+  "side": "sell",
+  "qty": "605452",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1254,
+  "side": "sell",
+  "qty": "77094",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1255,
+  "side": "sell",
+  "qty": "1711",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1256,
+  "side": "sell",
+  "qty": "1714",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1257,
+  "side": "sell",
+  "qty": "1775",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1258,
+  "side": "buy",
+  "notional_quote_units": "1366950",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1259,
+  "side": "sell",
+  "qty": "1874",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1260,
+  "side": "buy",
+  "notional_quote_units": "1116123",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1261,
+  "side": "sell",
+  "qty": "1785",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1262,
+  "side": "sell",
+  "qty": "1868",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1263,
+  "side": "sell",
+  "qty": "1678",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1264,
+  "side": "buy",
+  "notional_quote_units": "1095385",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1265,
+  "side": "buy",
+  "notional_quote_units": "1344690",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1266,
+  "side": "sell",
+  "qty": "1869",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1267,
+  "side": "sell",
+  "qty": "1788",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1268,
+  "side": "buy",
+  "notional_quote_units": "1114917",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1269,
+  "side": "buy",
+  "notional_quote_units": "1652246",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1270,
+  "side": "buy",
+  "notional_quote_units": "1357550",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1271,
+  "side": "buy",
+  "notional_quote_units": "2419997",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1272,
+  "side": "buy",
+  "notional_quote_units": "33344264",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1273,
+  "side": "buy",
+  "notional_quote_units": "1053527",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1274,
+  "side": "sell",
+  "qty": "153607",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1275,
+  "side": "sell",
+  "qty": "136598",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1300,
+  "side": "buy",
+  "notional_quote_units": "264530968",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1301,
+  "side": "buy",
+  "notional_quote_units": "248793836",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1302,
+  "side": "buy",
+  "notional_quote_units": "281469512",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1303,
+  "side": "buy",
+  "notional_quote_units": "278922942",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1304,
+  "side": "buy",
+  "notional_quote_units": "1611883",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1332,
+  "side": "sell",
+  "qty": "195938",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1333,
+  "side": "sell",
+  "qty": "363502",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1334,
+  "side": "sell",
+  "qty": "379961",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1335,
+  "side": "sell",
+  "qty": "538319",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1336,
+  "side": "sell",
+  "qty": "272828",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1337,
+  "side": "sell",
+  "qty": "30701",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1352,
+  "side": "buy",
+  "notional_quote_units": "207942789",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1353,
+  "side": "buy",
+  "notional_quote_units": "168243629",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1354,
+  "side": "buy",
+  "notional_quote_units": "173806659",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1355,
+  "side": "buy",
+  "notional_quote_units": "1034740",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1356,
+  "side": "sell",
+  "qty": "2092",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1357,
+  "side": "sell",
+  "qty": "1962",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1358,
+  "side": "sell",
+  "qty": "1820",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1359,
+  "side": "sell",
+  "qty": "180477",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1360,
+  "side": "sell",
+  "qty": "180058",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1361,
+  "side": "sell",
+  "qty": "143361",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1362,
+  "side": "sell",
+  "qty": "79907",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1363,
+  "side": "sell",
+  "qty": "81717",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1364,
+  "side": "sell",
+  "qty": "81713",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1365,
+  "side": "sell",
+  "qty": "81709",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1366,
+  "side": "sell",
+  "qty": "80363",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1393,
+  "side": "buy",
+  "notional_quote_units": "127260046",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1394,
+  "side": "buy",
+  "notional_quote_units": "116365475",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1395,
+  "side": "buy",
+  "notional_quote_units": "33335266",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1396,
+  "side": "buy",
+  "notional_quote_units": "133490335",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1397,
+  "side": "buy",
+  "notional_quote_units": "9384397",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1398,
+  "side": "sell",
+  "qty": "2086",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1399,
+  "side": "sell",
+  "qty": "163520",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1400,
+  "side": "sell",
+  "qty": "160128",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1401,
+  "side": "sell",
+  "qty": "150871",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1402,
+  "side": "sell",
+  "qty": "122569",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1403,
+  "side": "sell",
+  "qty": "53872",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1404,
+  "side": "sell",
+  "qty": "23795",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1405,
+  "side": "sell",
+  "qty": "24245",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1407,
+  "side": "buy",
+  "notional_quote_units": "79646085",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1408,
+  "side": "buy",
+  "notional_quote_units": "1363455",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1409,
+  "side": "sell",
+  "qty": "1827",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1410,
+  "side": "buy",
+  "notional_quote_units": "1078551",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1411,
+  "side": "sell",
+  "qty": "113770",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1412,
+  "side": "sell",
+  "qty": "21563",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1424,
+  "side": "buy",
+  "notional_quote_units": "381014439",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1425,
+  "side": "buy",
+  "notional_quote_units": "1604660",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1426,
+  "side": "sell",
+  "qty": "615742",
+  "max_slippage_bps": 10000
+ },
+ {
+  "seq": 1427,
+  "side": "sell",
+  "qty": "28508",
+  "max_slippage_bps": 10000
+ }
+]
